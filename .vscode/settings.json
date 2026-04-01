@@ -1,0 +1,15 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.jdt.ls.java.home": "C:\\Users\\sujee\\.jdk\\jdk-25",
+    "java.import.maven.java.home": "C:\\Users\\sujee\\.jdk\\jdk-25",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-25",
+            "path": "C:\\Users\\sujee\\.jdk\\jdk-25",
+            "default": true
+        }
+    ],
+    "maven.terminal.useJavaHome": true,
+    "maven.executable.path": "C:\\Users\\sujee\\.maven\\maven-3.9.14\\bin\\mvn.cmd"
+}
